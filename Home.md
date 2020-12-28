@@ -44,3 +44,8 @@ module_hotfixes=true
 ```
 yum install nginx
 ```
+
+4、开机启动
+```
+systemctl enable nginx
+```
