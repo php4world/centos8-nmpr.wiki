@@ -42,7 +42,21 @@ yum install mysql-community-server
 systemctl start mysqld
 ```
 
-5、开机启动
+6、开机启动
 ```
 systemctl enable mysqld
+```
+
+7、查看默认密码
+```
+grep 'temporary password' /var/log/mysqld.log
+```
+
+8、修改默认密码
+```
+// 使用默认密码登录MySQL
+mysql -uroot -p
+
+// 修改默认密码
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass4!';
 ```
