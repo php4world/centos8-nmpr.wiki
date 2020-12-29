@@ -31,7 +31,7 @@ yum install https://mirrors.aliyun.com/remi/enterprise/remi-release-8.rpm
 > 注释所有的`mirrorlist`和`baseurl`
 > 复制一份`baseurl`并替换成阿里源
 
-// 一个示例，以后再写一个脚本
+一个示例，以后再写一个脚本
 ```
 [remi]
 name=Remi's RPM repository for Enterprise Linux 8 - $basearch
@@ -42,4 +42,15 @@ baseurl=https://mirrors.aliyun.com/remi/enterprise/8/remi/$basearch/
 enabled=0
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi.el8
+```
+
+3、切换默认PHP版本
+```
+yum module reset php
+yum module install php:remi-7.4
+```
+
+4、安装PHP及扩展
+```
+yum install php-xxx
 ```
