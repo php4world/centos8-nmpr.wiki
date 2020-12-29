@@ -15,7 +15,7 @@ yum install mysql-server
 yum install https://dev.mysql.com/get/mysql80-community-release-el8-1.noarch.rpm
 ```
 
-2、根据需要切换默认MySQL版本
+2、根据需要切换默认MySQL版本（没有yum-config-manager命令的话，需安装yum-utils）
 
 ```
 // yum
