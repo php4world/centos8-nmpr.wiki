@@ -1,0 +1,46 @@
+### 安装MySQL
+
+> 安装ECS（EL8系统）默认的MySQL
+
+```
+yum install mysql-server
+```
+
+> 安装官方最新版本
+
+1、安装RPM包
+```
+yum install https://dev.mysql.com/get/mysql80-community-release-el8-1.noarch.rpm
+```
+
+2、根据需要切换默认MySQL版本
+
+```
+// yum
+yum-config-manager --disable mysql57-community
+yum-config-manager --enable mysql80-community
+
+// dnf
+dnf config-manager --disable mysql57-community
+dnf config-manager --enable mysql80-community
+```
+
+3、禁用默认的MySQL模块（仅限EL8系统）
+```
+yum module disable mysql
+```
+
+4、安装MySQL
+```
+yum install mysql-community-server
+```
+
+5、启动MySQL
+```
+systemctl start mysqld
+```
+
+5、开机启动
+```
+systemctl enable mysqld
+```
