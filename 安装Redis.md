@@ -28,7 +28,7 @@ cp redis.conf /etc/redis.conf
 
 `requirepass YouPassword`
 
-7、添加到系统服务，并设置开机启动
+7、配置系统服务
 ```
 touch /usr/lib/systemd/system/redis.service
 
@@ -46,4 +46,9 @@ PrivateTmp=true
 
 [Install]
 WantedBy=multi-user.target
+```
+
+8、开机启动
+```
+systemctl enable redis.service
 ```
