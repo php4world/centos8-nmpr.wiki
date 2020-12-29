@@ -6,6 +6,8 @@
 yum install mysql-server
 ```
 
+
+
 > 安装官方最新版本
 
 1、安装RPM包
