@@ -22,5 +22,5 @@ sed -i 's|^metalink|#metalink|' /etc/yum.repos.d/epel*
 
 > 安装`remi`源
 ```
-dnf install https://mirrors.aliyun.com/remi/enterprise/remi-release-8.rpm
+yum install https://mirrors.aliyun.com/remi/enterprise/remi-release-8.rpm
 ```
